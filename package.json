@@ -1,0 +1,24 @@
+{
+  "name": "workbench",
+  "version": "1.0.0",
+  "description": "A workbench Project",
+  "homepage": "https://github.com/MarkusBarkus/workbench#readme",
+  "bugs": {
+    "url": "https://github.com/MarkusBarkus/workbench/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MarkusBarkus/workbench.git"
+  },
+  "license": "ISC",
+  "author": "Mohmd Alsaidi",
+  "type": "module",
+  "main": "client.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
